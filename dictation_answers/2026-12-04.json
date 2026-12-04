@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-04 (Fri)",
+  "theme": "Economy / Finance (stock market, business, jobs)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy",
+      "text": "Many people save money in the bank to buy a new house.",
+      "translation_kr": "많은 사람들이 새 집을 사기 위해 은행에 돈을 저축합니다.",
+      "tricky_parts": [
+        {
+          "part": "save money",
+          "why_kr": "'save'의 v와 'money'의 m 발음이 이어서 들릴 때 '세이브머니'가 아닌 '세이프머니'처럼 자음이 뭉개져 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "save money",
+          "meaning_kr": "돈을 저축하다"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "The company decided to hire three new accountants for the finance department.",
+      "translation_kr": "그 회사는 재무 부서를 위해 세 명의 새로운 회계사를 고용하기로 결정했습니다.",
+      "tricky_parts": [
+        {
+          "part": "accountants",
+          "why_kr": "음절이 길고 가운데 음절(cou)과 끝소리(tants)가 빠르게 지나가서 단어 인식이 어렵습니다."
+        },
+        {
+          "part": "finance department",
+          "why_kr": "'finance'의 e와 'department'의 d가 겹치면서 '파이낸스 디파트먼트'가 하나의 호흡으로 빠르게 연음되어 들립니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "accountant",
+          "meaning_kr": "회계사"
+        },
+        {
+          "word": "finance department",
+          "meaning_kr": "재무 부서"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting style",
+      "text": "On Friday, the stock market closed higher due to strong quarterly earnings reports.",
+      "translation_kr": "금요일, 강력한 분기 실적 보고서 덕분에 주식 시장이 상승 마감했습니다.",
+      "tricky_parts": [
+        {
+          "part": "closed higher",
+          "why_kr": "'closed'의 d음과 'higher'의 h음이 연음되면서 d가 거의 들리지 않고 '클로즈하이얼'처럼 묵음 처리된 것처럼 들립니다."
+        },
+        {
+          "part": "quarterly earnings",
+          "why_kr": "'quarterly'의 발음(쿼터리)과 'earnings'의 모음 시작이 합쳐져서 발음이 까다롭습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "stock market",
+          "meaning_kr": "주식 시장"
+        },
+        {
+          "word": "quarterly earnings",
+          "meaning_kr": "분기 실적"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom or phrasal verb",
+      "text": "We need to cut back on office expenses to survive this economic slowdown.",
+      "translation_kr": "우리는 이번 경제 침체에서 살아남기 위해 사무실 지출을 줄여야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "cut back on",
+          "why_kr": "세 단어가 연이어 빠르게 발음되면서 '컷 백 온'이 아니라 '커백컨'처럼 연음되어 리듬감 있게 들립니다."
+        },
+        {
+          "part": "economic slowdown",
+          "why_kr": "'economic'의 강세 위치와 'slowdown'이 연결될 때 호흡이 짧아져 한국어 학습자가 단어 경계를 놓치기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "cut back on",
+          "meaning_kr": "~을 줄이다"
+        },
+        {
+          "word": "economic slowdown",
+          "meaning_kr": "경기 침체, 경제 성장 둔화"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge (fast speech / contractions)",
+      "text": "If you're planning to invest, you'll need to keep an eye on the inflation rate.",
+      "translation_kr": "만약 투자할 계획이라면, 인플레이션율을 계속 주시해야 할 것입니다.",
+      "tricky_parts": [
+        {
+          "part": "If you're",
+          "why_kr": "'you are'의 축약형인 'you're'가 약하게 발음되어 '이어' 또는 '여'처럼 대충 들리기 쉽습니다."
+        },
+        {
+          "part": "keep an eye on",
+          "why_kr": "대표적인 연음구간으로 '킵 앤 아이 온'이 아니라 '키퍼나이온'처럼 모든 단어가 매끄럽게 붙어서 발음됩니다."
+        },
+        {
+          "part": "you'll",
+          "why_kr": "'you will'의 축약형으로 고유의 'l' 발음이 모음 사이에서 빠르게 지나쳐 '율'처럼 들립니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "keep an eye on",
+          "meaning_kr": "~을 주시하다, 눈을 떼지 않다"
+        },
+        {
+          "word": "inflation rate",
+          "meaning_kr": "물가 상승률, 인플레이션율"
+        }
+      ]
+    }
+  ]
+}
