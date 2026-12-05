@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-05 (Sat)",
+  "theme": "Daily Life (food, travel, health, relationships)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy everyday expression",
+      "text": "Could you please tell me where the nearest grocery store is?",
+      "translation_kr": "가장 가까운 식료품점이 어디에 있는지 말씀해 주시겠어요?",
+      "tricky_parts": [
+        {
+          "part": "where the",
+          "why_kr": "'where'의 'e'와 'the'의 'th'가 연음되면서 소리가 뭉개져 들리기 쉽습니다."
+        },
+        {
+          "part": "grocery store",
+          "why_kr": "두 단어의 자음이 겹쳐서 'gro-cer-y'의 음절이 빠르게 지나치므로 주의가 필요합니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "grocery store",
+          "meaning_kr": "식료품점"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "We need to reserve a quiet table for our business lunch tomorrow.",
+      "translation_kr": "우리는 내일 비즈니스 점심을 위해 조용한 테이블을 예약해야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "reserve a",
+          "why_kr": "'reserve'의 끝소리 'v'와 관사 'a'가 자연스럽게 연음되어 '리저브어'처럼 들립니다."
+        },
+        {
+          "part": "business lunch",
+          "why_kr": "'business'의 's' 발음 뒤에 오는 'l'음 때문에 단어 경계를 구분하기 어렵습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "reserve",
+          "meaning_kr": "예약하다"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting style",
+      "text": "Local health officials reported that over fifteen hundred residents visited clinics today.",
+      "translation_kr": "지역 보건 당국은 오늘 1,500명이 넘는 주민들이 병원을 방문했다고 보고했습니다.",
+      "tricky_parts": [
+        {
+          "part": "reported that",
+          "why_kr": "'reported'의 끝소리 'ed'가 약하게 발음되고 바로 'that'으로 이어져 소리가 흡수됩니다."
+        },
+        {
+          "part": "fifteen hundred",
+          "why_kr": "'fifteen'의 강세와 'hundred'의 연이은 자음 때문에 숫자의 규모를 정확히 캐치하기 어렵습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "health officials",
+          "meaning_kr": "보건 당국 관계자"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom or phrasal verb",
+      "text": "After a long week of work, I really need to blow off some steam.",
+      "translation_kr": "긴 한 주간의 일과 후에, 나는 정말 스트레스를 좀 풀 필요가 있다.",
+      "tricky_parts": [
+        {
+          "part": "blow off",
+          "why_kr": "'blow'와 'off'가 연음되어 '블로워프'처럼 들리며, 숙어의 의미를 모르면 받아쓰기 어렵습니다."
+        },
+        {
+          "part": "some steam",
+          "why_kr": "'some'의 모음이 약화되고 'steam'의 's' 소리와 겹쳐 한 단어처럼 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "blow off steam",
+          "meaning_kr": "스트레스를 풀다"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge fast speech",
+      "text": "If you've been feeling exhausted lately, you'll definitely want to take a break.",
+      "translation_kr": "만약 최근에 계속 지쳐있었다면, 당신은 분명히 휴식을 취하고 싶을 것입니다.",
+      "tricky_parts": [
+        {
+          "part": "you've been",
+          "why_kr": "'you've'의 축약형과 'been'이 매우 빠르게 발음되어 '이브빈'처럼 축약되어 들립니다."
+        },
+        {
+          "part": "you'll definitely",
+          "why_kr": "'you'll'과 'definitely'가 연달아 나오면서 삼음절 단어의 중간 모음이 탈락해 들리기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "exhausted",
+          "meaning_kr": "기진맥진한, 지친"
+        }
+      ]
+    }
+  ]
+}
