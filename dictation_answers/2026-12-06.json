@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-06 (Sun)",
+  "theme": "Daily Life (food, travel, health, relationships)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy",
+      "text": "Please remember to drink enough water throughout the busy workday.",
+      "translation_kr": "바쁜 업무 시간 동안 물을 충분히 마시는 것을 기억해 주세요.",
+      "tricky_parts": [
+        {
+          "part": "throughout",
+          "why_kr": "th와 gh 발음이 섞여 있어 한국어에 없는 마찰음과 묵음 때문에 단어가 한 번에 들리지 않고 뭉개져 들리기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "throughout",
+          "meaning_kr": "~동안, 도처에"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "We need to reschedule our team lunch meeting due to unexpected traffic.",
+      "translation_kr": "예상치 못한 교통 체증 때문에 팀 점심 회의 일정을 변경해야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "reschedule",
+          "why_kr": "미국 영어에서 sch 음가가 '스'와 'sk' 중간 발음으로 빠르게 지나가며, 음절이 길어 받아쓰기할 때 스펠링을 놓치기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "reschedule",
+          "meaning_kr": "일정을 변경하다"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting style",
+      "text": "Local authorities announced that over fifty restaurants failed health inspections yesterday.",
+      "translation_kr": "지역 당국은 어제 50개 이상의 음식점이 위생 점검에서 불합격했다고 발표했습니다.",
+      "tricky_parts": [
+        {
+          "part": "failed health",
+          "why_kr": "failed의 끝소리 d와 health의 첫소리 h가 연음되면서 d음이 거의 탈락하고 'fail health'처럼 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "authorities",
+          "meaning_kr": "당국, 기관"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom / phrasal verb",
+      "text": "If you feel stressed, you should try to blow off some steam tonight.",
+      "translation_kr": "스트레스가 쌓인다면, 오늘 밤에 스트레스를 해소하려고 노력해 보세요.",
+      "tricky_parts": [
+        {
+          "part": "blow off some steam",
+          "why_kr": "관용구 표현으로 직역하면 '김을 빼다'여서, 문맥을 모르면 'steam' 단어를 놓치거나 의미를 유추하기 어렵습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "blow off some steam",
+          "meaning_kr": "스트레스를 해소하다"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge",
+      "text": "You're gonna love the new recipe I've shared with our group chat.",
+      "translation_kr": "우리 단체 대화방에 공유한 새로운 레시피를 정말 좋아하게 될 거야.",
+      "tricky_parts": [
+        {
+          "part": "You're gonna",
+          "why_kr": "구어체 축약형으로 'You are going to'가 아주 빠르게 발음되어 '여구나'처럼 들리기 때문에 초중급 학습자가 받아쓰기 가장 까다로운 부분입니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "recipe",
+          "meaning_kr": "조리법, 레시피"
+        }
+      ]
+    }
+  ]
+}
