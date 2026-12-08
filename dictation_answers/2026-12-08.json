@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-08 (Tue)",
+  "theme": "Economy / Finance (stock market, business, jobs)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy",
+      "text": "Many people check the stock market prices every single morning.",
+      "translation_kr": "많은 사람들이 매일 아침 주식 시장 가격을 확인합니다.",
+      "tricky_parts": [
+        {
+          "part": "stock market",
+          "why_kr": "'ck'와 'm'이 만나면서 k음이 약화되고 자연스럽게 연음되어 '스딱마켓'처럼 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "stock market",
+          "meaning_kr": "주식 시장"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "Our company plans to hire new employees for the marketing department.",
+      "translation_kr": "우리 회사는 마케팅 부서를 위해 신규 직원을 채용할 계획입니다.",
+      "tricky_parts": [
+        {
+          "part": "plans to hire",
+          "why_kr": "'plans'의 's'와 'to'의 't'가 부드럽게 이어져서 '플랜즈투'가 아닌 '플랜스투'처럼 들리기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "department",
+          "meaning_kr": "부서"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting style",
+      "text": "The quarterly financial report shows a significant increase in total revenue.",
+      "translation_kr": "분기별 재무 보고서는 총수익의 상당한 증가를 보여줍니다.",
+      "tricky_parts": [
+        {
+          "part": "quarterly",
+          "why_kr": "'qu' 발음과 'r' 발음이 연속되어 한국어에 없는 음가라 정확히 식별하기 어렵습니다."
+        },
+        {
+          "part": "significant increase",
+          "why_kr": "'cant'의 끝소리 t와 'increase'의 i가 연음되어 한 단어처럼 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "revenue",
+          "meaning_kr": "수익, 세입"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom / phrasal verb",
+      "text": "We need to cut back on business expenses to survive this economic slowdown.",
+      "translation_kr": "우리는 이번 경기 침체에서 살아남기 위해 사업 비용을 줄여야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "cut back on",
+          "why_kr": "세 단어가 연달아 빠르게 발음되면서 '컷배컨' 또는 '커배컨'처럼 뭉개져 들립니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "cut back on",
+          "meaning_kr": "~을 줄이다"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge (fast speech / contractions)",
+      "text": "You'll find that they've already invested all their money in tech stocks.",
+      "translation_kr": "당신은 그들이 이미 모든 돈을 기술 주식에 투자했다는 것을 알게 될 것입니다.",
+      "tricky_parts": [
+        {
+          "part": "You'll find that",
+          "why_kr": "'You'll'과 'find'가 빠르게 축약되고 연음되어 '율파인데'처럼 들릴 수 있습니다."
+        },
+        {
+          "part": "they've already",
+          "why_kr": "현재완료 축약형 'they've'와 'already'가 결합하여 '데이브얼레디' 형태로 빠르게 지나갑니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "tech stocks",
+          "meaning_kr": "기술주"
+        }
+      ]
+    }
+  ]
+}
