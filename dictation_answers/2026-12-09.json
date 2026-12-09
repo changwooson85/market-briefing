@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-09 (Wed)",
+  "theme": "Daily Life (food, travel, health, relationships)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy",
+      "text": "Please remember to drink plenty of water throughout the day.",
+      "translation_kr": "하루 종일 물을 충분히 마시는 것을 기억해 주세요.",
+      "tricky_parts": [
+        {
+          "part": "plenty of",
+          "why_kr": "'plenty'의 t와 'of'가 연음되어 '플레니럽'처럼 들리기 때문에 'of'를 놓치기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "throughout",
+          "meaning_kr": "~동안 내내, 도처에"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "We should confirm our flight reservation before leaving for the airport.",
+      "translation_kr": "공항으로 출발하기 전에 비행기 예약 사항을 확인해야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "confirm our",
+          "why_kr": "'confirm'의 마지막 자음 m과 'our'가 부드럽게 연결되어 '컨피어머'처럼 발음됩니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "reservation",
+          "meaning_kr": "예약"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting style",
+      "text": "Local authorities advise residents to stock up on groceries for the weekend.",
+      "translation_kr": "지방 당국은 주민들에게 주말을 위해 식료품을 비축해 둘 것을 권고합니다.",
+      "tricky_parts": [
+        {
+          "part": "stock up on",
+          "why_kr": "세 단어가 빠르게 이어지면서 '스탁업온'이 아니라 '스탁어폰'처럼 연음되어 들립니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "authorities",
+          "meaning_kr": "당국, 관계 기관"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom or phrasal verb",
+      "text": "I tried to call him earlier, but the line was completely tied up.",
+      "translation_kr": "아까 그에게 전화하려고 했지만, 통화 중이라 연결이 안 되었다.",
+      "tricky_parts": [
+        {
+          "part": "tied up",
+          "why_kr": "'tied'의 d와 'up'이 연음되어 '타이덥'처럼 들리며, 수동태 관용구를 인식하기 어렵습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "tied up",
+          "meaning_kr": "(전화가) 통화 중인, 바쁜"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge",
+      "text": "If you're feeling exhausted, you'll definitely need to call in sick tomorrow.",
+      "translation_kr": "만약 녹초가 되었다면, 내일은 분명히 병가 전화(결근 통보)를 해야 할 것이다.",
+      "tricky_parts": [
+        {
+          "part": "you're feeling",
+          "why_kr": "'you're'와 'feeling'이 축약되고 빠르게 발음되어 '여필링'처럼 들릴 수 있습니다."
+        },
+        {
+          "part": "call in sick",
+          "why_kr": "세 단어가 강세 없이 빠르게 지나가므로 원어민의 연음 속에서 단어를 분리해 듣기 어렵습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "exhausted",
+          "meaning_kr": "기진맥진한, 녹초가 된"
+        }
+      ]
+    }
+  ]
+}
