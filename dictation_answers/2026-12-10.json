@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-10 (Thu)",
+  "theme": "Technology / IT (AI, gadgets, tech companies)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy",
+      "text": "Please turn off your smartphone before the meeting starts.",
+      "translation_kr": "회의가 시작되기 전에 스마트폰을 꺼주세요.",
+      "tricky_parts": [
+        {
+          "part": "turn off",
+          "why_kr": "'turn'과 'off'가 연음되어 '터너프'처럼 들리기 때문에 'turn'을 놓치기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "smartphone",
+          "meaning_kr": "스마트폰"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "The company launched a new software update for all users.",
+      "translation_kr": "그 회사는 모든 사용자를 위한 새로운 소프트웨어 업데이트를 출시했다.",
+      "tricky_parts": [
+        {
+          "part": "launched a",
+          "why_kr": "'launched'의 끝소리 'd'와 관사 'a'가 연음되어 '론처'처럼 한 단어처럼 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "launch",
+          "meaning_kr": "출시하다"
+        },
+        {
+          "word": "update",
+          "meaning_kr": "업데이트"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting style",
+      "text": "According to the report, artificial intelligence will transform the global economy.",
+      "translation_kr": "보도에 따르면, 인공지능이 글로벌 경제를 바꿀 것이라고 한다.",
+      "tricky_parts": [
+        {
+          "part": "According to",
+          "why_kr": "빠른 속도로 발음될 때 '어코딩 투'가 아니라 '어코딩루'처럼 부드럽게 굴러 들릴 수 있습니다."
+        },
+        {
+          "part": "artificial intelligence",
+          "why_kr": "두 단어가 합쳐져 '인공지능'을 뜻할 때 강세와 연음 때문에 발음이 뭉개지기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "artificial intelligence",
+          "meaning_kr": "인공지능"
+        },
+        {
+          "word": "transform",
+          "meaning_kr": "변화시키다"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom or phrasal verb",
+      "text": "Our engineering team is working around the clock to fix the bug.",
+      "translation_kr": "우리 엔지니어링 팀은 버그를 고치기 위해 밤낮으로 일하고 있습니다.",
+      "tricky_parts": [
+        {
+          "part": "working around the clock",
+          "why_kr": "관용구 'around the clock'의 단어들이 빠르게 연음되어 초급자에게는 한 번에聞き기 어렵습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "around the clock",
+          "meaning_kr": "밤낮으로, 2 내내"
+        },
+        {
+          "word": "bug",
+          "meaning_kr": "소프트웨어 결함, 버그"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge",
+      "text": "You'll find that they've already backed up all your important data.",
+      "translation_kr": "당신은 그들이 이미 중요한 데이터를 모두 백업해 둔 것을 알게 될 것입니다.",
+      "tricky_parts": [
+        {
+          "part": "You'll find that",
+          "why_kr": "'You will'이 'You'll'로 축약되고 'find that'이 빠르게 이어져 '파인댓'으로 묵음 처리되듯 들립니다."
+        },
+        {
+          "part": "they've already",
+          "why_kr": "'they have'의 축약형 'they've'와 'already'가 연결되면서 강세가 약해져 놓치기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "back up",
+          "meaning_kr": "백업하다, 예비해 두다"
+        },
+        {
+          "word": "important",
+          "meaning_kr": "중요한"
+        }
+      ]
+    }
+  ]
+}
