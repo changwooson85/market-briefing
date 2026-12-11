@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-11 (Fri)",
+  "theme": "Economy / Finance (stock market, business, jobs)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy",
+      "text": "Many people save money in the bank to buy a new house.",
+      "translation_kr": "많은 사람들이 새 집을 사기 위해 은행에 돈을 저축합니다.",
+      "tricky_parts": [
+        {
+          "part": "save money",
+          "why_kr": "'save'의 끝소리 [v]와 'money'의 시작소리 [m]가 빠르게 이어질 때 발음이 뭉개져 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "save",
+          "meaning_kr": "저축하다, 모으다"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "The company decided to hire five new employees for the marketing department.",
+      "translation_kr": "그 회사는 마케팅 부서에서 일할 다섯 명의 신입 사원을 채용하기로 결정했습니다.",
+      "tricky_parts": [
+        {
+          "part": "decided to",
+          "why_kr": "'decided'의 뒤에 오는 'to'가 약하게 발음되어 'decide'의 과거형인지 잘 안 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "department",
+          "meaning_kr": "부서, 학과"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting style",
+      "text": "Stock prices rose sharply on Friday following the unexpected interest rate cut.",
+      "translation_kr": "예상치 못한 금리 인하의 여파로 금요일에 주가가 급등했습니다.",
+      "tricky_parts": [
+        {
+          "part": "rose sharply",
+          "why_kr": "'rose'와 'sharply'가 연음되면서 'r' 발음이 겹쳐서 한국인 학습자가 단어 경계를 놓치기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "interest rate",
+          "meaning_kr": "금리, 이율"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom / phrasal verb",
+      "text": "We need to cut back on expenses to survive this difficult economic downturn.",
+      "translation_kr": "우리는 이번 어려운 경기 침체에서 살아남기 위해 지출을 줄여야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "cut back on",
+          "why_kr": "전치사와 부사가 연달아 나오는 구동사로, 원어민의 빠른 발음에서는 '컷배컨'처럼 한 단어처럼 들립니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "cut back on",
+          "meaning_kr": "줄이다, 삭감하다"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge",
+      "text": "They've realized that it'll take months before the local market recovers completely.",
+      "translation_kr": "그들은 지역 시장이 완전히 회복되기까지 몇 달이 걸릴 것이라는 점을 깨달았습니다.",
+      "tricky_parts": [
+        {
+          "part": "They've realized that it'll",
+          "why_kr": "축약형('They've', 'it'll')이 연속으로 등장하고 강세가 없는 단어들이 약화되어 발음되므로 연음 구간을 캐치하기 매우 어렵습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "realize",
+          "meaning_kr": "깨닫다, 인식하다"
+        }
+      ]
+    }
+  ]
+}
