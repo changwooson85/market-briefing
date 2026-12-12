@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-12 (Sat)",
+  "theme": "Daily Life (food, travel, health, relationships)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy",
+      "text": "Please remember to drink enough water throughout the busy afternoon.",
+      "translation_kr": "바쁜 오후 시간 동안 물을 충분히 마시는 것을 기억해 주세요.",
+      "tricky_parts": [
+        {
+          "part": "remember to",
+          "why_kr": "'remember'의 'er' 발음과 'to'가 연음되면서 '버멤버 투'가 아닌 빠르게 '러멤버루'처럼 들려 자칫 놓치기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "throughout",
+          "meaning_kr": "~동안, 내내"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business",
+      "text": "We need to reschedule our weekly team meeting due to unexpected traffic.",
+      "translation_kr": "예기치 못한 교통 체증 때문에 주간 팀 회의 일정을 변경해야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "due to unexpected",
+          "why_kr": "'due to'의 't'음과 'unexpected'의 모음 'u'가 부드럽게 연음되어 '듀투 언익스펙티드'가 하나의 덩어리처럼 들립니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "reschedule",
+          "meaning_kr": "일정을 변경하다"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news",
+      "text": "Local authorities advise all citizens to boil tap water before consumption.",
+      "translation_kr": "지역 당국은 모든 시민들에게 음용하기 전에 수돗물을 끓여 마시라고 권고합니다.",
+      "tricky_parts": [
+        {
+          "part": "local authorities",
+          "why_kr": "'local'의 'l' 받침과 'authorities'의 모음이 연음되며, 'authorities'의 강세가 약해져 단어 인식이 까다롭습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "consumption",
+          "meaning_kr": "소비, 음용"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom",
+      "text": "It takes time to get used to waking up early for morning jogs.",
+      "translation_kr": "아침 조깅을 위해 일찍 일어나는 것에 익숙해지는 데는 시간이 걸린다.",
+      "tricky_parts": [
+        {
+          "part": "get used to",
+          "why_kr": "'used to'의 'd'와 't'가 만나 발음이 뭉개지므로 '겟 유즈드 투'가 아니라 '겟 유스투'처럼 들립니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "get used to",
+          "meaning_kr": "~에 익숙해지다"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge",
+      "text": "You'll never regret spending quality time with your closest friends tonight.",
+      "translation_kr": "오늘 밤 가장 친한 친구들과 알찬 시간을 보낸 것을 절대 후회하지 않을 것입니다.",
+      "tricky_parts": [
+        {
+          "part": "You'll never",
+          "why_kr": "'You will'의 축약형 'You'll'과 'never'가 빠르게 연음되어 '유얼네버' 또는 '율네버'로 들려 주어를 놓치기 쉽습니다."
+        },
+        {
+          "part": "spending quality",
+          "why_kr": "'spending'의 'g'가 생략되거나 약화되고 바로 'quality'와 연결되어 발음됩니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "quality time",
+          "meaning_kr": "의미 있는 시간, 알찬 시간"
+        }
+      ]
+    }
+  ]
+}
