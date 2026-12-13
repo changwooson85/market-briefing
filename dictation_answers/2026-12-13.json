@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-13 (Sun)",
+  "theme": "Daily Life (food, travel, health, relationships)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy",
+      "text": "Please remember to bring your umbrella because it might rain later.",
+      "translation_kr": "나중에 비가 올 수도 있으니까 우산을 꼭 챙겨오세요.",
+      "tricky_parts": [
+        {
+          "part": "remember to",
+          "why_kr": "'remember'의 'r' 발음과 'to'가 연음되면서 '터'처럼 들려 'remember to'를 한 단어로 오인하기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "umbrella",
+          "meaning_kr": "우산"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "Our team needs to reschedule the weekly meeting due to a sudden conflict.",
+      "translation_kr": "우리 팀은 갑작스러운 일정 겹침 때문에 주간 회의 일정을 변경해야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "reschedule",
+          "why_kr": "강세가 'ched'에 있고 'sch' 발음이 한국어에 없는 마찰음이라 빠르게 지나갈 때 놓치기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "conflict",
+          "meaning_kr": "일정 충돌, 갈등"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting style",
+      "text": "Local authorities announced that the downtown subway station will close on Monday.",
+      "translation_kr": "지역 당국은 시내 지하철역이 월요일에 폐쇄될 것이라고 발표했습니다.",
+      "tricky_parts": [
+        {
+          "part": "authorities announced",
+          "why_kr": "'authorities'의 복수형 어미와 'announced'의 첫 소리가 겹치면서 발음이 뭉개져 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "authorities",
+          "meaning_kr": "당국, 관계자들"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom / phrasal verb",
+      "text": "I really need to cut down on sugar to improve my overall health.",
+      "translation_kr": "전반적인 건강을 개선하기 위해 정말로 설탕 섭취를 줄여야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "cut down on",
+          "why_kr": "전치사 'down'과 'on'이 연음되어 '다우넌'처럼 들리기 때문에 숙어를 모르면 받아쓰기 어렵습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "cut down on",
+          "meaning_kr": "~을 줄이다"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge",
+      "text": "If you're feeling exhausted, you'd better take a break and get some rest.",
+      "translation_kr": "만약 피곤하다면, 휴식을 취하고 좀 쉬는 것이 좋을 거예요.",
+      "tricky_parts": [
+        {
+          "part": "you'd better",
+          "why_kr": "'you'd'의 'd'음이 약하게 발음되고 'better'의 'tt'가 부드러운 플랩음(r 발음 유사)으로 바뀌어 '유베러'처럼 빠르게 지나갑니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "exhausted",
+          "meaning_kr": "지친, 탈진한"
+        }
+      ]
+    }
+  ]
+}
