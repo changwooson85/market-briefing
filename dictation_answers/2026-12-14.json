@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-14 (Mon)",
+  "theme": "Technology / IT (AI, gadgets, tech companies)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy",
+      "text": "Please turn off your smartphone before the meeting starts.",
+      "translation_kr": "회의가 시작되기 전에 스마트폰을 꺼주세요.",
+      "tricky_parts": [
+        {
+          "part": "turn off your",
+          "why_kr": "'turn'의 'n'과 'off'가 연음되어 '터너프'처럼 들리고, 'off your'가 이어져서 '어퓨어'처럼 빠르게 발음될 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "smartphone",
+          "meaning_kr": "스마트폰"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "The company will launch a new artificial intelligence tool next month.",
+      "translation_kr": "그 회사는 다음 달에 새로운 인공지능 도구를 출시할 예정이다.",
+      "tricky_parts": [
+        {
+          "part": "launch a new",
+          "why_kr": "'launch'의 'ch' 발음과 'a'가 자연스럽게 연결되며, 'new'의 모음 소리가 약하게 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "artificial intelligence",
+          "meaning_kr": "인공지능"
+        },
+        {
+          "word": "launch",
+          "meaning_kr": "출시하다"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting style",
+      "text": "According to a recent report, global smartphone sales increased by five percent.",
+      "translation_kr": "최근 보고서에 따르면, 전 세계 스마트폰 판매량이 5퍼센트 증가했다.",
+      "tricky_parts": [
+        {
+          "part": "According to",
+          "why_kr": "'According to'가 빠르게 발음될 때 '어코딩 투'가 아니라 '어코딩루'처럼 부드럽게 연음되어 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "recent report",
+          "meaning_kr": "최근 보고서"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom / phrasal verb",
+      "text": "We need to back up all important files before updating the software.",
+      "translation_kr": "우리는 소프트웨어를 업데이트하기 전에 모든 중요한 파일을 백업해야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "back up",
+          "why_kr": "구동사 'back up'에서 'k'와 'u'가 연음되어 '배컵'처럼 들리기 때문에 받아쓰기에서 놓치기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "back up",
+          "meaning_kr": "백업하다, 예비하다"
+        },
+        {
+          "word": "software",
+          "meaning_kr": "소프트웨어"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge (fast speech / contractions)",
+      "text": "You'll realize that it's much easier once you get used to the interface.",
+      "translation_kr": "인터페이스에 익숙해지고 나면 훨씬 더 쉽다는 것을 깨닫게 될 것입니다.",
+      "tricky_parts": [
+        {
+          "part": "You'll realize that",
+          "why_kr": "축약형 'You'll'과 'realize that'이 빠른 원어민 속도에서 하나의 덩어리로 뭉개져 들릴 수 있습니다."
+        },
+        {
+          "part": "get used to",
+          "why_kr": "'get'의 't'와 'used'의 'u'가 연음되고 뒤의 'to'가 약화되어 '겟유스투'가 아닌 '게듀스투'처럼 들립니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "get used to",
+          "meaning_kr": "~에 익숙해지다"
+        },
+        {
+          "word": "interface",
+          "meaning_kr": "인터페이스, 화면 구성"
+        }
+      ]
+    }
+  ]
+}
