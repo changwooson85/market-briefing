@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-16 (Wed)",
+  "theme": "Daily Life (food, travel, health, relationships)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy everyday expression",
+      "text": "Please remember to bring your passport and boarding pass to the airport tomorrow.",
+      "translation_kr": "내일 공항에 여권과 탑승권을 꼭 가지고 오는 것을 잊지 마세요.",
+      "tricky_parts": [
+        {
+          "part": "remember to",
+          "why_kr": "'remember'의 'r' 발음과 'to'의 약화 현상 때문에 'rememb-er-to'가 자연스럽게 이어져 't' 소리가 묵음처럼 들릴 수 있습니다."
+        },
+        {
+          "part": "passport and",
+          "why_kr": "'passport'의 끝소리 't'와 'and'의 첫소리 'a'가 연음되어 'passport and'가 하나의 단어처럼 빠르게 들립니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "boarding pass",
+          "meaning_kr": "탑승권"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "We need to confirm our restaurant reservation before meeting the clients this evening.",
+      "translation_kr": "오늘 저녁 고객들을 만나기 전에 식당 예약을 확인해야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "need to",
+          "why_kr": "원어민들은 'need to'를 '니더' 또는 '니투'처럼 빠르게 발음하여 'to'가 잘 안 들릴 수 있습니다."
+        },
+        {
+          "part": "restaurant",
+          "why_kr": "가운데 음절인 'tau'의 발음이 약화되어 '레스트런트'처럼 들리기 때문에 철자를 실수하기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "reservation",
+          "meaning_kr": "예약"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting style",
+      "text": "Over seventy percent of local restaurants reported increased sales during the holiday weekend.",
+      "translation_kr": "지역 식당의 70퍼센트 이상이 주말 연휴 동안 매출 증가를 보고했습니다.",
+      "tricky_parts": [
+        {
+          "part": "seventy percent",
+          "why_kr": "'seventy'의 't'와 'percent'의 'p'가 만나면서 자음이 겹쳐 빠르게 지나가기 때문에 정확한 숫자를 놓치기 쉽습니다."
+        },
+        {
+          "part": "reported increased",
+          "why_kr": "'reported'의 끝소리 'd'와 'increased'의 첫소리 'in'이 연음되어 단어 경계가 모호해집니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "sales",
+          "meaning_kr": "매출, 판매량"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom or phrasal verb",
+      "text": "I really need to cut down on drinking coffee late at night for better sleep.",
+      "translation_kr": "더 나은 수면을 위해 밤늦게 커피 마시는 것을 정말 줄여야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "cut down on",
+          "why_kr": "세 개의 단어가 연달아 이어지면서 '컷 다운 온'이 아니라 '커다운온'처럼 부드럽게 연음되어 들립니다."
+        },
+        {
+          "part": "late at",
+          "why_kr": "'late'의 끝소리 't'가 뒤의 'at'과 연음되어 '레이태랏'처럼 발음됩니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "cut down on",
+          "meaning_kr": "~을 줄이다"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge fast speech and contractions",
+      "text": "You're gonna love this recipe because it'll take you less than twenty minutes to cook.",
+      "translation_kr": "요리하는 데 20분도 안 걸리기 때문에 이 레시피가 정말 마음에 들 거예요.",
+      "tricky_parts": [
+        {
+          "part": "You're gonna",
+          "why_kr": "'You are going to'의 구어체 표현으로 매우 빠르게 축약되어 '여거나' 또는 '유어나'처럼 들립니다."
+        },
+        {
+          "part": "it'll take",
+          "why_kr": "'it will'의 축약형 'it'll'과 'take'가 연음되어 '이럴 테이크'가 아니라 '이럴테잌'처럼 한 호흡에 발음됩니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "recipe",
+          "meaning_kr": "조리법, 레시피"
+        }
+      ]
+    }
+  ]
+}
