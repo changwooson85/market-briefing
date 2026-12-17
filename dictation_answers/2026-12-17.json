@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-17 (Thu)",
+  "theme": "Technology / IT (AI, gadgets, tech companies)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy",
+      "text": "Please turn off your phone before entering the quiet meeting room.",
+      "translation_kr": "조용한 회의실에 들어가기 전에 휴대폰을 꺼주세요.",
+      "tricky_parts": [
+        {
+          "part": "turn off your",
+          "why_kr": "'turn'과 'off', 그리고 'your'가 연음되어 '터너퓨어'처럼 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "turn off",
+          "meaning_kr": "끄다"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business",
+      "text": "Our company needs to update the software security system by next week.",
+      "translation_kr": "우리 회사는 다음 주까지 소프트웨어 보안 시스템을 업데이트해야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "needs to",
+          "why_kr": "'needs to'의 's'와 't'가 겹치면서 '니즈투'가 아니라 '니스투' 또는 빠르게 '니즈루'처럼 발음됩니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "security system",
+          "meaning_kr": "보안 시스템"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news",
+      "text": "Global tech giants announced a joint investment of fifty million dollars today.",
+      "translation_kr": "글로벌 기술 기업들이 오늘 5천만 달러의 공동 투자를 발표했습니다.",
+      "tricky_parts": [
+        {
+          "part": "announced a",
+          "why_kr": "'announced'의 끝소리 'd'가 뒤의 관사 'a'와 연음되어 '어나운스더'로 들립니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "tech giant",
+          "meaning_kr": "대형 기술 기업"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom_phrasal",
+      "text": "Developers are working around the clock to fix the unexpected network bug.",
+      "translation_kr": "개발자들은 예상치 못한 네트워크 버그를 수정하기 위해 밤낮으로 일하고 있습니다.",
+      "tricky_parts": [
+        {
+          "part": "around the clock",
+          "why_kr": "'around'와 'the'가 빠르게 이어지며 '어라운더'로 들리고 'clock'의 받침 없는 k음 처리가 짧습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "around the clock",
+          "meaning_kr": "밤낮으로, 2내내"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge",
+      "text": "You'll find that AI tools are going to completely revolutionize modern workplaces.",
+      "translation_kr": "당신은 AI 도구가 현대의 직장들을 완전히 혁신할 것임을 알게 될 것입니다.",
+      "tricky_parts": [
+        {
+          "part": "You'll find that",
+          "why_kr": "축약형 'You'll'과 'find that'이 매우 빠르게 지나치며 '유얼파인다'처럼 뭉개져 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "revolutionize",
+          "meaning_kr": "대혁신을 일으키다"
+        }
+      ]
+    }
+  ]
+}
