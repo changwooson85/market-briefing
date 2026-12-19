@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-19 (Sat)",
+  "theme": "Daily Life (food, travel, health, relationships)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy",
+      "text": "Please remember to make a restaurant reservation before we leave tonight.",
+      "translation_kr": "오늘 밤 우리가 떠나기 전에 식당 예약하는 것을 잊지 마세요.",
+      "tricky_parts": [
+        {
+          "part": "make a",
+          "why_kr": "'make a'가 '메이카'처럼 연음되어 들리기 때문에 'make'와 'a'를 따로 인식하기 어려울 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "reservation",
+          "meaning_kr": "예약"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "Our team discussed the new travel itinerary during the morning meeting.",
+      "translation_kr": "우리 팀은 아침 회의 동안 새로운 여행 일정을 논의했습니다.",
+      "tricky_parts": [
+        {
+          "part": "discussed the",
+          "why_kr": "'discussed'의 끝소리 /t/와 'the'의 첫소리 /ð/가 겹치면서 '디스커스더'처럼 빠르게 지나쳐 잘 안 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "itinerary",
+          "meaning_kr": "여행 일정표"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting style",
+      "text": "Local health officials reported a significant increase in seasonal flu cases this winter.",
+      "translation_kr": "지역 보건 관계자들은 올겨울 계절성 독감 환자 수가 크게 증가했다고 보고했다.",
+      "tricky_parts": [
+        {
+          "part": "significant increase",
+          "why_kr": "'significant'의 끝소리 /t/가 생략되거나 다음 단어 'increase'와 연음되어 발음되므로 단어 경계를 놓치기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "significant",
+          "meaning_kr": "상당한, 중요한"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom or phrasal verb",
+      "text": "Jane decided to call off her weekend trip because she felt under the weather.",
+      "translation_kr": "제인은 몸이 안 좋아서 주말 여행을 취소하기로 결정했다.",
+      "tricky_parts": [
+        {
+          "part": "under the weather",
+          "why_kr": "관용구로 '몸이 안 좋은'이라는 뜻을 가지며 직역되지 않아 단어 뜻을 유추하기 어렵습니다."
+        },
+        {
+          "part": "call off",
+          "why_kr": "'취소하다'라는 의미의 이어동사(phrasal verb)로 'call'과 'off'가 연음되어 '캐러프'처럼 들립니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "call off",
+          "meaning_kr": "취소하다"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge",
+      "text": "You'll realize it's totally worth it once you've tasted her homemade pasta dish.",
+      "translation_kr": "그녀가 직접 만든 파스타 요리를 맛보면 완전히 그럴 가치가 있다는 걸 깨닫게 될 거예요.",
+      "tricky_parts": [
+        {
+          "part": "You'll realize it's",
+          "why_kr": "축약형 'You'll'과 'it's'가 연속으로 등장하고 빠른 원어민 발음에서 강세가 약해져 형태를 정확히 캐치하기 어렵습니다."
+        },
+        {
+          "part": "once you've",
+          "why_kr": "'once you've'가 '원츄브' 형태로 빠르게 축약 및 연음되어 들리므로 문법 구조를 놓치기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "worth it",
+          "meaning_kr": "가치 있는"
+        }
+      ]
+    }
+  ]
+}
