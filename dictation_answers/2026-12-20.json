@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-20 (Sun)",
+  "theme": "Daily Life (food, travel, health, relationships)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy",
+      "text": "Please remember to drink enough water throughout the busy workday.",
+      "translation_kr": "바쁜 업무 중에도 충분한 물을 마시는 것을 잊지 마세요.",
+      "tricky_parts": [
+        {
+          "part": "throughout",
+          "why_kr": "'th' 발음과 'gh' 묵음 때문에 한국어 소리와 달라 '쓰루아웃'으로 정확히 인지하기 어렵습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "throughout",
+          "meaning_kr": "~동안에, 도처에"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "We need to reschedule our team meeting due to unexpected traffic delays.",
+      "translation_kr": "예상치 못한 교통 지연으로 인해 팀 회의 일정을 변경해야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "reschedule",
+          "why_kr": "미국 영어에서 'sch'가 'sk' 소리로 나며, 'due to'가 연음되어 빠르게 지나갑니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "reschedule",
+          "meaning_kr": "일정을 변경하다"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting style",
+      "text": "Local authorities announced that the new public health guidelines take effect next Monday.",
+      "translation_kr": "지방 당국은 새로운 공중보건 지침이 다음 주 월요일부로 시행된다고 발표했습니다.",
+      "tricky_parts": [
+        {
+          "part": "authorities",
+          "why_kr": "번데기 발음(th)과 모음 사이의 t가 굴러가는 소리(Flap T) 때문에 단어 인식이 까다롭습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "authorities",
+          "meaning_kr": "당국, 권한"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom / phrasal verb",
+      "text": "After months of careful planning, they finally decided to call off the trip.",
+      "translation_kr": "몇 달간의 신중한 계획 끝에, 그들은 마침내 여행을 취소하기로 결정했습니다.",
+      "tricky_parts": [
+        {
+          "part": "call off",
+          "why_kr": "연음 현상으로 인해 '콜 오프'가 아니라 '카러프'처럼 들려 관용구를 쉽게 캐치하기 어렵습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "call off",
+          "meaning_kr": "취소하다"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge (fast speech)",
+      "text": "You're gonna love the new restaurant we've discovered in downtown Seoul.",
+      "translation_kr": "너는 우리가 서울 시내에서 발견한 그 새로운 식당을 아주 좋아하게 될 거야.",
+      "tricky_parts": [
+        {
+          "part": "You're gonna",
+          "why_kr": "구어체 축약형으로 'You are going to'가 빠르게 발음되어 '여가나' 혹은 '유어거나'처럼 들립니다."
+        },
+        {
+          "part": "we've",
+          "why_kr": "주어 'we'와 조동사 'have'의 축약형으로, 뒤따르는 단어와 연음되어 쉽게 놓칠 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "discover",
+          "meaning_kr": "발견하다"
+        }
+      ]
+    }
+  ]
+}
