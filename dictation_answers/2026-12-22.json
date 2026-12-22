@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-22 (Tue)",
+  "theme": "Economy / Finance (stock market, business, jobs)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy",
+      "text": "Please submit your monthly expense report before the end of the day.",
+      "translation_kr": "오늘 일과가 끝나기 전에 월간 지출 보고서를 제출해 주세요.",
+      "tricky_parts": [
+        {
+          "part": "expense report",
+          "why_kr": "'expense'의 /s/와 'report'의 /r/ 발음이 연음되어 '익스펜스 리포트'가 아니라 '익스펜스리포-ㄹ'처럼 빠르게 이어져 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "expense report",
+          "meaning_kr": "지출 보고서"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "The company announced a significant increase in quarterly net profit.",
+      "translation_kr": "그 회사는 분기 순이익이 크게 증가했다고 발표했습니다.",
+      "tricky_parts": [
+        {
+          "part": "quarterly net profit",
+          "why_kr": "'quarterly'의 모음 발음과 'net profit'의 받침 /t/와 'p'가 연음되면서 한국어에 없는 강세 패턴으로 인해 단어가 뭉개져 들리기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "net profit",
+          "meaning_kr": "순이익"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting style",
+      "text": "According to the financial report, inflation remained stable throughout the third quarter.",
+      "translation_kr": "재무 보고서에 따르면, 인플레이션은 3분기 내내 안정적인 상태를 유지했습니다.",
+      "tricky_parts": [
+        {
+          "part": "throughout",
+          "why_kr": "어두의 /θ/ 발음과 이어진 모음, 그리고 'out'의 /t/가 약화되어 들리기 때문에 한국인 학습자가 단어 경계를 놓치기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "inflation",
+          "meaning_kr": "인플레이션, 물가 상승"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom / phrasal verb",
+      "text": "We need to cut back on unnecessary operational costs to survive this market downturn.",
+      "translation_kr": "우리는 이 시장 침체에서 살아남기 위해 불필요한 운영비를 줄여야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "cut back on",
+          "why_kr": "'cut'의 /t/와 'back'의 /k/, 그리고 'on'이 연음되면서 '컷 백 온'이 아니라 '커백온'처럼 빠르게 발음되어 구동사를 캐치하기 어렵습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "cut back on",
+          "meaning_kr": "~을 줄이다"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge",
+      "text": "If you're planning to invest in stocks, you'll need to do your research first.",
+      "translation_kr": "주식에 투자할 계획이라면, 먼저 조사를 해봐야 할 것입니다.",
+      "tricky_parts": [
+        {
+          "part": "If you're planning",
+          "why_kr": "'If you're'가 축약되어 '이퓨어' 혹은 '이프얼'처럼 빠르게 지나가고, 'planning to'가 '플래닝 투'가 아닌 '플래닝터'로 약화되어 들립니다."
+        },
+        {
+          "part": "you'll need to",
+          "why_kr": "'you'll'과 'need to'가 합쳐져 원어민의 빠른 연음 속에서 '유울 니더'처럼 발음되므로 형태를 정확히 듣고 받아쓰기 까다롭습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "invest in",
+          "meaning_kr": "~에 투자하다"
+        }
+      ]
+    }
+  ]
+}
