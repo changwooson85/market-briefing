@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-24 (Thu)",
+  "theme": "Technology / IT (AI, gadgets, tech companies)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy everyday",
+      "text": "Please remember to update your smartphone software before going to bed tonight.",
+      "translation_kr": "오늘 밤 잠들기 전에 스마트폰 소프트웨어 업데이트하는 것을 잊지 마세요.",
+      "tricky_parts": [
+        {
+          "part": "update your",
+          "why_kr": "'t'와 'y'가 연음되어 '업데이트 유어'가 아니라 '업데이처'처럼 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "software",
+          "meaning_kr": "소프트웨어"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "The marketing team needs a detailed report on the new artificial intelligence project.",
+      "translation_kr": "마케팅 팀은 새로운 인공지능 프로젝트에 대한 상세한 보고서가 필요합니다.",
+      "tricky_parts": [
+        {
+          "part": "needs a",
+          "why_kr": "'needs'의 's'와 'a'가 자연스럽게 연음되어 '니드사'처럼 들리기 쉽습니다."
+        },
+        {
+          "part": "artificial intelligence",
+          "meaning_kr": "음절이 길고 't' 발음이 약화되어 발음 속도가 빠를 때 놓치기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "artificial intelligence",
+          "meaning_kr": "인공지능(AI)"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting style",
+      "text": "Major tech companies invested over five billion dollars in renewable energy sources last year.",
+      "translation_kr": "대형 기술 기업들이 작년에 재생 가능 에너지원에 50억 달러 이상을 투자했습니다.",
+      "tricky_parts": [
+        {
+          "part": "invested over",
+          "why_kr": "'invested'의 끝소리 'ed'와 'over'가 연음되어 '인베스디도버'처럼 들립니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "renewable energy",
+          "meaning_kr": "재생 가능 에너지"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom / phrasal verb",
+      "text": "Our engineering department is working around the clock to iron out software bugs.",
+      "translation_kr": "우리 엔지니어링 부서는 소프트웨어 결함을 해결하기 위해 밤낮으로 일하고 있습니다.",
+      "tricky_parts": [
+        {
+          "part": "iron out",
+          "why_kr": "숙어 표현으로 '아이언 아웃'이 빠른 연음으로 '아이언아웃'이 아닌 '아이얼나웃'처럼 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "iron out",
+          "meaning_kr": "(문제·갈등 등을) 해결하다, 바로잡다"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge / fast speech with contractions",
+      "text": "If you've already backed up your files, it'll only take a few minutes.",
+      "translation_kr": "이미 파일을 백업했다면, 불과 몇 분밖에 걸리지 않을 것입니다.",
+      "tricky_parts": [
+        {
+          "part": "you've already",
+          "why_kr": "'you've'의 약화된 발음과 'already'가 빠르게 붙어 원어민처럼 캐치하기 어렵습니다."
+        },
+        {
+          "part": "it'll only",
+          "why_kr": "'it'll'의 축약형과 'only'가 연음되어 '이럴오울리'처럼 빠르게 지나갑니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "back up",
+          "meaning_kr": "백업하다, 데이터의 사본을 만들다"
+        }
+      ]
+    }
+  ]
+}
