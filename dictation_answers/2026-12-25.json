@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-25 (Fri)",
+  "theme": "Economy / Finance (stock market, business, jobs)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy",
+      "text": "Many people save money in the bank to buy a new house.",
+      "translation_kr": "많은 사람들이 새집을 사기 위해 은행에 돈을 저축합니다.",
+      "tricky_parts": [
+        {
+          "part": "save money",
+          "why_kr": "'save'의 마지막 자음 /v/와 'money'의 첫 자음 /m/이 이어질 때 입모양이 빠르게 바뀌어 정확히 듣기 어려울 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "save money",
+          "meaning_kr": "돈을 저축하다"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "The company decided to hire three new managers for the marketing department.",
+      "translation_kr": "그 회사는 마케팅 부서를 위해 세 명의 새로운 매니저를 채용하기로 결정했습니다.",
+      "tricky_parts": [
+        {
+          "part": "decided to",
+          "why_kr": "과거형 'decided'의 /d/와 'to'의 /t/가 겹쳐지면서 하나의 소리로 축약되어 들리기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "department",
+          "meaning_kr": "부서"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting",
+      "text": "According to the financial report, stock prices increased by five percent yesterday.",
+      "translation_kr": "재무 보고서에 따르면, 어제 주가가 5퍼센트 상승했습니다.",
+      "tricky_parts": [
+        {
+          "part": "increased by",
+          "why_kr": "'increased'의 끝소리 /d/와 'by'가 연음되어 '인크리리즈 바이'처럼 매끄럽게 이어집니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "financial report",
+          "meaning_kr": "재무 보고서"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom / phrasal verb",
+      "text": "We need to cut back on our monthly expenses to survive this economic downturn.",
+      "translation_kr": "우리는 이번 경제 불황에서 살아남기 위해 월별 지출을 줄여야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "cut back on",
+          "why_kr": "전치사와 부사가 연달아 나오는 구동사로, 발음이 빠르게 뭉개져 들리기 쉬운 구간입니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "cut back on",
+          "meaning_kr": "줄이다, 삭감하다"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge",
+      "text": "You'll find that it's tough to make a profit in this volatile market.",
+      "translation_kr": "이 변동성이 큰 시장에서 수익을 내기가 힘들다는 것을 알게 될 것입니다.",
+      "tricky_parts": [
+        {
+          "part": "You'll find that it's",
+          "why_kr": "축약어 'You'll'과 'it's'가 연속으로 등장하고 강세가 없는 단어들이 빠르게 지나쳐 문장 구조 파악이 어렵습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "volatile",
+          "meaning_kr": "변동성이 심한"
+        }
+      ]
+    }
+  ]
+}
