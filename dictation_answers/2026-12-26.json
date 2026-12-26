@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-26 (Sat)",
+  "theme": "Daily Life (food, travel, health, relationships)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy",
+      "text": "Please remember to bring your umbrella because it might rain later.",
+      "translation_kr": "나중에 비가 올 수도 있으니까 우산을 챙기는 것을 잊지 마세요.",
+      "tricky_parts": [
+        {
+          "part": "remember to",
+          "why_kr": "'r' 발음과 't' 발음이 부드럽게 연음되어 '러멤버 투'가 아닌 '러멤버루'처럼 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "umbrella",
+          "meaning_kr": "우산"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "We need to reschedule our team meeting to Friday afternoon.",
+      "translation_kr": "우리 팀 회의 일정을 금요일 오후로 변경해야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "reschedule",
+          "why_kr": "미국 영어에서는 '레스케줄'로 발음되어 한국어 외래어(리스케줄)와 다르게 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "reschedule",
+          "meaning_kr": "일정을 변경하다"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting",
+      "text": "Local authorities reported that over fifty flights were delayed due to heavy fog.",
+      "translation_kr": "지역 당국은 짙은 안개로 인해 50편 이상의 항공편이 지연되었다고 보고했습니다.",
+      "tricky_parts": [
+        {
+          "part": "were delayed",
+          "why_kr": "'were'의 'r' 소리가 뒤의 'delayed'와 자연스럽게 연음되어 빠르게 지나갑니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "authorities",
+          "meaning_kr": "당국, 관계 기관"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom or phrasal verb",
+      "text": "I really need to cut down on drinking coffee after six o'clock.",
+      "translation_kr": "나는 6시 이후에 커피 마시는 것을 정말 줄여야 한다.",
+      "tricky_parts": [
+        {
+          "part": "cut down on",
+          "why_kr": "세 단어가 연달아 빠르게 발음되면서 '컷 다운 온'이 아니라 '러' 소리가 연음되어 들립니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "cut down on",
+          "meaning_kr": "~을 줄이다"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge (fast speech/contractions)",
+      "text": "You'll probably find that it's much easier once you get the hang of it.",
+      "translation_kr": "일단 요령을 터득하고 나면 훨씬 더 쉽다는 것을 알게 될 것입니다.",
+      "tricky_parts": [
+        {
+          "part": "You'll probably",
+          "why_kr": "축약형 'You'll'과 'probably'가 결합하여 '유프라블리'가 아닌 매우 빠른 속도로 뭉개져 들릴 수 있습니다."
+        },
+        {
+          "part": "get the hang of it",
+          "why_kr": "연음 현상과 약화 현상 때문에 '겟 더 행 어브 잇'이 '게더행어빗'처럼 한 단어처럼 들립니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "get the hang of",
+          "meaning_kr": "~의 요령을 터득하다"
+        }
+      ]
+    }
+  ]
+}
