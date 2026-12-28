@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-28 (Mon)",
+  "theme": "Technology / IT (AI, gadgets, tech companies)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy",
+      "text": "Please remember to update your smartphone software before you go to sleep.",
+      "translation_kr": "잠들기 전에 스마트폰 소프트웨어를 업데이트하는 것을 기억해 주세요.",
+      "tricky_parts": [
+        {
+          "part": "update your",
+          "why_kr": "'t'와 'y'가 만나 '취' 발음(연음)으로 들려 '업데이트 유어'가 아닌 '업데이트쳐'처럼 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "software",
+          "meaning_kr": "소프트웨어"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "Our engineering team successfully launched the new artificial intelligence application this morning.",
+      "translation_kr": "우리 엔지니어링 팀은 오늘 아침 새로운 인공지능 애플리케이션을 성공적으로 출시했습니다.",
+      "tricky_parts": [
+        {
+          "part": "successfully launched",
+          "why_kr": "'fully'의 'lly'와 'launched'의 'l'이 겹치면서 빠르게 지나가기 때문에 단어가 뭉쳐 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "artificial intelligence",
+          "meaning_kr": "인공지능"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting",
+      "text": "Over seventy percent of global companies plan to adopt cloud computing by 2027.",
+      "translation_kr": "글로벌 기업의 70퍼센트 이상이 2027년까지 클라우드 컴퓨팅을 도입할 계획입니다.",
+      "tricky_parts": [
+        {
+          "part": "seventy percent",
+          "why_kr": "'seventy'의 't'음이 약하게 발음되고, 'percent'와 연음되어 발음 속도가 빠를 때 놓치기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "adopt",
+          "meaning_kr": "도입하다, 채택하다"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom or phrasal verb",
+      "text": "We need to look into why the latest security system keeps crashing unexpectedly.",
+      "translation_kr": "우리는 최신 보안 시스템이 왜 자꾸 예기치 않게 다운되는지 조사해 볼 필요가 있다.",
+      "tricky_parts": [
+        {
+          "part": "look into",
+          "why_kr": "'조사하다'라는 의미의 구동사로, 'look'과 'into'가 빠르게 연음되어 '루킨투'처럼 하나의 단어처럼 들립니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "look into",
+          "meaning_kr": "조사하다, 알아보다"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge",
+      "text": "You'll find that they've already backed up all the important database files securely.",
+      "translation_kr": "당신은 그들이 이미 모든 중요한 데이터베이스 파일을 안전하게 백업해 둔 것을 알게 될 것입니다.",
+      "tricky_parts": [
+        {
+          "part": "You'll find that they've",
+          "why_kr": "'You'll', 'that', 'they've' 같은 축약형과 연음이 연속으로 등장하여 원어민의 빠른 속도에서 단어 경계를 구분하기 매우 어렵습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "back up",
+          "meaning_kr": "백업하다, 지원하다"
+        }
+      ]
+    }
+  ]
+}
