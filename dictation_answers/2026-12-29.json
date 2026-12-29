@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-29 (Tue)",
+  "theme": "Economy / Finance (stock market, business, jobs)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy everyday",
+      "text": "Many people check their bank accounts every morning before work.",
+      "translation_kr": "많은 사람들이 출근하기 전에 매일 아침 은행 계좌를 확인합니다.",
+      "tricky_parts": [
+        {
+          "part": "check their",
+          "why_kr": "'check'의 끝소리 'k'와 'their'의 'th'가 연음되면서 '체크 데어'가 아니라 '체케어'처럼 빠르게 뭉개져 들리기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "bank account",
+          "meaning_kr": "은행 계좌"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "The company hired a new manager to improve overall sales performance.",
+      "translation_kr": "그 회사는 전반적인 매출 실적을 개선하기 위해 새로운 매니저를 고용했습니다.",
+      "tricky_parts": [
+        {
+          "part": "hired a",
+          "why_kr": "'hired'의 'd' 발음과 'a'가 자연스럽게 연음되어 '하이러'처럼 들리기 때문에 과거형 '-ed'를 놓치기 쉽습니다."
+        },
+        {
+          "part": "overall",
+          "why_kr": "강세가 첫 음절(o-)에 있고 두 개의 'l' 발음이 이어져 한국어 발음과 괴리가 있어 잘 안 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "sales performance",
+          "meaning_kr": "매출 실적"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting style",
+      "text": "Stock prices rose sharply on Tuesday following strong quarterly profit reports.",
+      "translation_kr": "강한 분기별 이익 보고서에 힘입어 화요일에 주가가 급등했습니다.",
+      "tricky_parts": [
+        {
+          "part": "rose sharply",
+          "why_kr": "'rose'의 'se' 발음 바로 뒤에 'sharply'의 'sh'가 와서 자음이 겹칠 때 발음이 뭉개지기 쉽습니다."
+        },
+        {
+          "part": "quarterly profit",
+          "why_kr": "'quarterly'의 모음 발음과 'profit'의 'p' 발음이 빠르게 지나가서 단어 경계를 구분하기 어렵습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "quarterly profit",
+          "meaning_kr": "분기 순이익"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom / phrasal verb",
+      "text": "We need to cut back on expenses to survive this difficult economic period.",
+      "translation_kr": "우리는 이 어려운 경제 시기를 살아남기 위해 지출을 줄여야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "cut back on",
+          "why_kr": "세 단어가 연달아 빠르게 발음되면서 '컷 백 온'이 아니라 '커백언'처럼 하나의 소리로 이어져 들립니다."
+        },
+        {
+          "part": "economic period",
+          "why_kr": "'economic'의 강세 위치와 'period'의 약한 모음 때문에 원어민의 빠른 속도에서 단어 인식이 어렵습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "cut back on",
+          "meaning_kr": "줄이다, 삭감하다"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge fast speech",
+      "text": "You'll see profits go up if you've got a solid marketing plan.",
+      "translation_kr": "탄탄한 마케팅 계획이 있다면 수익이 오르는 것을 보게 될 것입니다.",
+      "tricky_parts": [
+        {
+          "part": "You'll see",
+          "why_kr": "축약형 'You'll'의 'l' 발음이 약하게 처리되어 대명사 주어만 간신히 들리고 조동사가 누락된 것처럼 들릴 수 있습니다."
+        },
+        {
+          "part": "if you've got",
+          "why_kr": "'if'와 'you've got'이 연음과 빠른 축약을 거치며 '이프유브갓'이 아니라 '이뷰갓' 형태로 빠르게 지나쳐 받아쓰기 까다롭습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "solid",
+          "meaning_kr": "탄탄한, 견고한"
+        }
+      ]
+    }
+  ]
+}
