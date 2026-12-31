@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-31 (Thu)",
+  "theme": "Technology / IT (AI, gadgets, tech companies)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy",
+      "text": "Please remember to update your smartphone software before going to bed tonight.",
+      "translation_kr": "오늘 밤 잠자리에 들기 전에 스마트폰 소프트웨어를 업데이트하는 것을 잊지 마세요.",
+      "tricky_parts": [
+        {
+          "part": "update your",
+          "why_kr": "'t'와 'y'가 만나 [취] 발음으로 연음되면서 '업데이트 이어'가 아닌 '업데이처'처럼 들릴 수 있습니다."
+        },
+        {
+          "part": "software",
+          "why_kr": "어두의 's'와 'f' 발음이 빠르게 지나가며 한국어 자음과 달라 놓치기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "update",
+          "meaning_kr": "업데이트하다, 최신 상태로 만들다"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "Our engineering team launched a new artificial intelligence tool for customer support.",
+      "translation_kr": "우리 엔지니어링 팀은 고객 지원을 위한 새로운 인공지능 도구를 출시했습니다.",
+      "tricky_parts": [
+        {
+          "part": "launched a",
+          "why_kr": "'launched'의 끝소리 'd'와 'a'가 자연스럽게 연음되어 '런취더'처럼 들립니다."
+        },
+        {
+          "part": "artificial intelligence",
+          "why_kr": "단어가 길고 연음이 많아 '아티피셜 인텔리전스'의 강세와 음절을 정확히聞き기 어렵습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "launch",
+          "meaning_kr": "출시하다, 시작하다"
+        },
+        {
+          "word": "customer support",
+          "meaning_kr": "고객 지원"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting style",
+      "text": "According to the latest report, global tech sales increased by fifteen percent this year.",
+      "translation_kr": "최근 보고서에 따르면, 올해 글로벌 기술 기기 판매량이 15퍼센트 증가했습니다.",
+      "tricky_parts": [
+        {
+          "part": "According to",
+          "why_kr": "'according to'가 약화되어 '어코딩 투'가 아니라 '어코딩더'처럼 빠르게 발음됩니다."
+        },
+        {
+          "part": "increased by",
+          "why_kr": "'increased'의 'd'와 'by'가 축약되면서 소리가 뭉개져 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "according to",
+          "meaning_kr": "~에 따르면"
+        },
+        {
+          "word": "increase",
+          "meaning_kr": "증가하다"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom / phrasal verb",
+      "text": "We need to figure out why the mobile application keeps crashing during peak hours.",
+      "translation_kr": "우리는 왜 피크 시간에 모바일 애플리케이션 자꾸 다운되는지 알아내야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "figure out",
+          "why_kr": "구동사 'figure'와 'out'이 연음되어 '피겨라우트'가 아닌 '피겨라우'처럼 들릴 수 있습니다."
+        },
+        {
+          "part": "keeps crashing",
+          "why_kr": "'keeps'의 's'와 'crashing'의 'c'가 겹치며 빠르게 지나가 듣기 까다롭습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "figure out",
+          "meaning_kr": "알아내다, 이해하다"
+        },
+        {
+          "word": "peak hours",
+          "meaning_kr": "최고조 시간대, 혼잡 시간대"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge (fast speech / contractions)",
+      "text": "You'll be amazed once you've tried the new voice recognition feature on your device.",
+      "translation_kr": "기기에서 새로운 음성 인식 기능을 써보면 깜짝 놀라실 겁니다.",
+      "tricky_parts": [
+        {
+          "part": "You'll be",
+          "why_kr": "축약형 'You'll'과 'be'가 빠르게 연음되어 '율비' 또는 '유얼비'처럼 약하게 발음됩니다."
+        },
+        {
+          "part": "once you've tried",
+          "why_kr": "'once'와 'you've'의 축약형이 연음되면서 단어 경계가 모호해져 잘 안 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "amazed",
+          "meaning_kr": "놀란"
+        },
+        {
+          "word": "voice recognition",
+          "meaning_kr": "음성 인식"
+        }
+      ]
+    }
+  ]
+}
