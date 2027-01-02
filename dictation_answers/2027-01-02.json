@@ -1,0 +1,100 @@
+{
+  "date": "2027-01-02 (Sat)",
+  "theme": "Daily Life (food, travel, health, relationships)",
+  "sentences": [
+    {
+      "id": 1,
+      "level": "easy",
+      "text": "Please remember to buy some fresh milk and eggs on your way home.",
+      "translation_kr": "집에 오는 길에 신선한 우유와 달걀을 좀 사는 것을 잊지 마세요.",
+      "tricky_parts": [
+        {
+          "part": "on your way",
+          "why_kr": "'on your'가 연음되어 '온 이어'가 아니라 '온유어' 또는 '오뉴어'처럼 빠르게 발음되어 놓치기 쉽습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "fresh",
+          "meaning_kr": "신선한"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "level": "business basics",
+      "text": "We need to reschedule our quarterly health checkup appointment for next Tuesday.",
+      "translation_kr": "우리의 분기별 건강검진 예약을 다음주 화요일로 다시 조정해야 합니다.",
+      "tricky_parts": [
+        {
+          "part": "quarterly",
+          "why_kr": "발음할 때 강세가 첫 음절에 있고, 'r'과 'l' 발음이 연속되어 한국어에는 없는 소리라聞き取り(청취)가 까다롭습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "reschedule",
+          "meaning_kr": "일정을 변경하다"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "level": "news reporting style",
+      "text": "Local authorities advise citizens to stay indoors due to heavy snowfall and dangerous roads.",
+      "translation_kr": "지역 당국은 폭설과 위험한 도로로 인해 시민들에게 실내에 머물라고 권고합니다.",
+      "tricky_parts": [
+        {
+          "part": "due to",
+          "why_kr": "빠른 스피치에서 'due'의 'd'와 'to'가 붙어 '듀투'가 아닌 부드러운 '듀우루'처럼 연음되어 들릴 수 있습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "authorities",
+          "meaning_kr": "당국, 관계 기관"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "level": "idiom or phrasal verb",
+      "text": "After a long argument, they finally decided to clear the air and become friends again.",
+      "translation_kr": "오랜 말다툼 끝에, 그들은 마침내 오해를 풀고 다시 친구가 되기로 결심했습니다.",
+      "tricky_parts": [
+        {
+          "part": "clear the air",
+          "why_kr": "직역하면 '공기를 맑게 하다'이지만 '오해를 풀다, 분위기를 쇄신하다'라는 관용구로 쓰여 의미를 유추하기 어렵습니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "argument",
+          "meaning_kr": "논쟁, 말다툼"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "level": "challenge (fast speech)",
+      "text": "You're gonna love this local restaurant because they've got the best handmade pasta in town.",
+      "translation_kr": "이 동네에서 가장 맛있는 수제 파스타가 있어서 너도 이 현지 식당을 아주 좋아하게 될 거야.",
+      "tricky_parts": [
+        {
+          "part": "You're gonna",
+          "why_kr": "'You are going to'가 구어체에서 축약되어 '여거나' 혹은 '유어거너'처럼 빠르게 지나가기 때문에 단어를 정확히 캐치하기 어렵습니다."
+        },
+        {
+          "part": "they've got",
+          "why_kr": "'have got'의 축약형 'they've'와 'got'이 연음되어 '데이브갓'이 아니라 '데이브갓'이 순식간에 발음됩니다."
+        }
+      ],
+      "key_vocab": [
+        {
+          "word": "handmade",
+          "meaning_kr": "수제의"
+        }
+      ]
+    }
+  ]
+}
